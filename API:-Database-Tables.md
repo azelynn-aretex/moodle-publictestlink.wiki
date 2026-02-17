@@ -46,3 +46,13 @@ Stores all session information by non-users.
 | expireson | INT(10) NN | Expiry date of the session. |
 | lastaccessedon | INT(10) NN | Date when the session was last accessed. |
 | isrevoked | INT(1) NN | Determines if the session is logged out (`1` = yes, `0` = no) |
+
+# `linktoken`
+Stores information about public links.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| id | INT(10) | Primary key |
+| token | CHAR(64) NN | The unhashed token used as the `token=` value for the link. |
+| quizid | INT(10) NN | Foreign key to `quiz.id` |
+| timecreated | INT(10) NN | Link creation time |
