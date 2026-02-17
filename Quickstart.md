@@ -1,5 +1,10 @@
 How to get the plugin working in no-time!
 
+# Known Issues
+**The plugin currently doesn't work with essay question types.** For some reason, Moodle decided to link essay questions to actual users, which is not possible unless the question type is reimplemented altogether. We recognize that this is a limitation that is unacceptable in certain contexts since essay questions are appropriate for long answers and is the only way to accept files in quizzes, however it would require considerable efforts to implement.
+
+Currently, the plugin will continue to work with essay questions, but will error out once it reaches an essay question.
+
 # Installation
 
 ## Through the Moodle Site
@@ -47,3 +52,6 @@ cd /var/www/moodle/public/local
 
 3. You may now take the quiz as usual.
 
+# Viewing Public Responses
+You may then view in progress and submitted attempts from non-users through the `Results` tab.
+<img width="1281" height="354" alt="image" src="https://github.com/user-attachments/assets/ab26cc6a-8a72-44dc-8aa1-1c976ef62210" />
